@@ -2,9 +2,9 @@ function BetterKitchen() {
   return (
     <main className="case-study">
       <section className="case-study__hero">
-        <p>01 / Product Engineering</p>
+        <p className="case-study__category">01 / Product Engineering</p>
         <h1>Better Kitchen</h1>
-        <p>Simplifying inventory entry through receipt scanning</p>
+        <p className="case-study__subtitle">Simplifying inventory entry through receipt scanning</p>
       </section>
       <section className="case-study__visuals">
         <div></div>
@@ -28,16 +28,16 @@ function BetterKitchen() {
         </dl>
       </section>
       <section className="case-study__section">
-        <h2>01 / The Challenge</h2>
+        <h2><span>01</span> / The Challenge</h2>
       </section>
       <section className="case-study__section">
-        <h2>02 / The Engineering Approach</h2>
+        <h2><span>02</span> / The Engineering Approach</h2>
       </section>
       <section className="case-study__section">
-        <h2>03 / Evolving The Architecture</h2>
+        <h2><span>03</span> / Evolving The Architecture</h2>
       </section>
       <section className="case-study__section">
-        <h2>04 / Outcomes and Reflections</h2>
+        <h2><span>04</span> / Outcomes and Reflections</h2>
       </section>
     </main>
   );

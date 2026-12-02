@@ -206,6 +206,94 @@ body{
     }
 }
 
+.case-study {
+    width: 100%;
+    max-width: 1200px;
+    padding: 10px;
+    margin-inline: auto;
+}
+
+.case-study__hero {
+    text-align: left;
+    border-bottom: 1px solid #D9B59C;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.case-study__hero h1 {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    color: #252438;
+}
+
+.case-study__category {
+    font-family: 'DM Sans', sans-serif;
+    color: #F07838
+}
+
+.case-study__subtitle {
+    font-family: 'DM Sans', sans-serif;
+    color: #252438
+}
+
+.case-study__visuals {
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #D9B59C;
+    margin-bottom: 30px;
+}
+
+.case-study__overview {
+    font-family: 'DM Sans', sans-serif;
+    border-bottom: 1px solid #D9B59C;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+.case-study__overview dl {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.case-study__overview dt {
+    color: #A34B20;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.case-study__overview dd {
+    color: #252438;
+    font-weight: 400;
+}
+
+.case-study__section {
+    font-family: 'DM Sans', sans-serif;
+    color: #252438;
+    line-height: 1.7;
+    border-bottom: 1px solid #D9B59C;
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+}
+
+.case-study__section h2 {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(1.75rem, 3vw, 3rem);
+    color: #252438;
+}
+
+.case-study__section h2 span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.875rem;
+    color: #A34B20;
+}
+
+@media (max-width: 768px) {
+    .case-study__overview dl {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* about css */
 .about-content{
     flex-basis: 100%;
